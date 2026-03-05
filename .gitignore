@@ -1,9 +1,19 @@
-node_modules/
-.env
+# Python
 venv/
 __pycache__/
 *.pyc
-dist/
+
+# Environment variables
+.env
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Build artifacts
 build/
-frontend/node_modules
-backend/venv
+dist/
+
+# OS junk
+.DS_Store
+Thumbs.db
