@@ -1,0 +1,14 @@
+{
+  "name": "ai-csp-resolver",
+  "private": true,
+  "scripts": {
+    "backend": "uvicorn backend.main:app --reload",
+    "frontend": "cd frontend && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "dependencies": {
+    "diff": "^8.0.3"
+  }
+}
