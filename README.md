@@ -1,5 +1,13 @@
 # AI CSP Resolver (Proof of Concept)
 
+![Python](https://img.shields.io/badge/Python-3.11+-blue)
+![React](https://img.shields.io/badge/React-Frontend-61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688)
+![LLM](https://img.shields.io/badge/LLM-OpenAI%20%7C%20Ollama-purple)
+![Status](https://img.shields.io/badge/status-POC-orange)
+![License](https://img.shields.io/badge/license-MIT-green)
+![GitHub stars](https://img.shields.io/github/stars/YOUR_USERNAME/ai-csp-resolver)
+
 AI CSP Resolver is a proof-of-concept security engineering tool that detects **Content Security Policy (CSP) violations** and generates **AI-assisted code fixes** with a human-in-the-loop review workflow.
 
 The goal of this project is to demonstrate how LLMs can assist developers in **identifying and remediating security issues directly within the development workflow**.
